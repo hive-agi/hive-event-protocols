@@ -1,5 +1,5 @@
 {:paths ["src" "resources"]
- :deps {org.clojure/clojure {:mvn/version "1.12.6"}
+ :deps {org.clojure/clojure {:mvn/version "1.12.8"}
 
         ;; FSM engine — compile, run, sub-FSM composition, FX
         io.github.hive-agi/hive-events {:mvn/version "0.6.6"}
@@ -8,7 +8,7 @@
         io.github.hive-agi/hive-dsl {:mvn/version "0.8.4"}
 
         ;; Function contracts (m/=>) — the single source for shapes + tests
-        metosin/malli {:mvn/version "0.20.3"}}
+        metosin/malli {:mvn/version "0.20.4"}}
 
  :aliases
  {
